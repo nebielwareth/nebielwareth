@@ -2,7 +2,7 @@
 <h3 align="center">Electrical & Automation Engineer · AI and IoT builder</h3>
 
 <p align="center">
-  <a href="https://nebielwareeth22.github.io"><img src="https://img.shields.io/badge/Portfolio-nebielwareeth22.github.io-111827?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"></a>
+  <a href="https://nebielwareth.github.io"><img src="https://img.shields.io/badge/Portfolio-nebielwareth.github.io-111827?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/muhammadnebielwareth"><img src="https://img.shields.io/badge/LinkedIn-muhammadnebielwareth-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:nebiel.wareeth22@gmail.com"><img src="https://img.shields.io/badge/Email-nebiel.wareeth22%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
@@ -21,10 +21,10 @@
 
 | Project | What it is | Stack |
 |---|---|---|
-| [**smart-parking-monitor-yolo**](https://github.com/nebielwareeth22/smart-parking-monitor-yolo) | Parking occupancy detection from existing CCTV, web dashboard with live counters | YOLOv8 · OpenCV · Flask |
-| [**rfid-attendance-system**](https://github.com/nebielwareeth22/rfid-attendance-system) | ESP8266 + RC522 attendance and balance terminals with self-healing Wi-Fi, plus a Google Sheets variant | ESP8266 · C++ · RFID |
-| [**cardiac-mri-segmentation**](https://github.com/nebielwareeth22/cardiac-mri-segmentation) | Segmentation of RV, myocardium and LV in cardiac MRI, Dice around 0.89 | PyTorch · Keras |
-| [**local-ai-chatbot**](https://github.com/nebielwareeth22/local-ai-chatbot) | Private document chatbot with citations, runs fully on a laptop | Ollama · Open WebUI · Docker |
+| [**smart-parking-monitor-yolo**](https://github.com/nebielwareth/smart-parking-monitor-yolo) | Parking occupancy detection from existing CCTV, web dashboard with live counters | YOLOv8 · OpenCV · Flask |
+| [**rfid-attendance-system**](https://github.com/nebielwareth/rfid-attendance-system) | ESP8266 + RC522 attendance and balance terminals with self-healing Wi-Fi, plus a Google Sheets variant | ESP8266 · C++ · RFID |
+| [**cardiac-mri-segmentation**](https://github.com/nebielwareth/cardiac-mri-segmentation) | Segmentation of RV, myocardium and LV in cardiac MRI, Dice around 0.89 | PyTorch · Keras |
+| [**local-ai-chatbot**](https://github.com/nebielwareth/local-ai-chatbot) | Private document chatbot with citations, runs fully on a laptop | Ollama · Open WebUI · Docker |
 
 ### Tech stack
 
@@ -63,8 +63,8 @@
 ### GitHub stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=nebielwareeth22&show_icons=true&hide_border=true&count_private=true" alt="GitHub stats">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nebielwareeth22&layout=compact&hide_border=true" alt="Top languages">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=nebielwareth&show_icons=true&hide_border=true&count_private=true" alt="GitHub stats">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nebielwareth&layout=compact&hide_border=true" alt="Top languages">
 </p>
 
 <p align="center"><i>Open to roles in electrical, automation and AI engineering, especially in energy, oil and gas and industrial technology.</i></p>
