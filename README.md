@@ -22,7 +22,7 @@
 | Project | What it is | Stack |
 |---|---|---|
 | [**smart-parking-monitor-yolo**](https://github.com/nebielwareth/smart-parking-monitor-yolo) | Parking occupancy detection from existing CCTV, web dashboard with live counters | YOLOv8 · OpenCV · Flask |
-| [**rfid-attendance-system**](https://github.com/nebielwareth/rfid-attendance-system) | ESP8266 + RC522 attendance and balance terminals with self-healing Wi-Fi, plus a Google Sheets variant | ESP8266 · C++ · RFID |
+| [**rfid-attendance-system**](https://github.com/nebielwareth/rfid-attendance-system) | RFID attendance and card balance terminals deployed in schools (commercial, showcase only) | ESP8266 · C++ · RFID |
 | [**cardiac-mri-segmentation**](https://github.com/nebielwareth/cardiac-mri-segmentation) | Segmentation of RV, myocardium and LV in cardiac MRI, Dice around 0.89 | PyTorch · Keras |
 | [**local-ai-chatbot**](https://github.com/nebielwareth/local-ai-chatbot) | Private document chatbot with citations, runs fully on a laptop | Ollama · Open WebUI · Docker |
 
