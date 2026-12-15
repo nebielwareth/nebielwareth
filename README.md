@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Muhammad Nebiel Wareth 👋</h1>
+<h1 align="center">Hi, I'm Muhammad Nebiel Wareth </h1>
 <h3 align="center">Electrical & Automation Engineer · AI and IoT builder</h3>
 
 <p align="center">
@@ -11,11 +11,11 @@
 
 ### About me
 
-- 🎓 B.Eng. Electrical Engineering, Universitas Syiah Kuala (GPA 3.42), focused on control systems, IoT and AI
-- 🅿️ Turned campus CCTV into a parking sensor with YOLOv8 (precision 0.991, mAP50 0.991), presented at **IEEE ICAIDES 2025**
-- 🏆 1st place, technology innovation, Engineering Expo 2023 · 2nd place, Habibie Tech Festival 2024
-- ⚙️ Programmed PLC logic for an ATS/AMF panel at an LNG facility and built RFID attendance terminals used in schools
-- 🌱 Currently exploring local LLMs, RAG and edge AI on microcontrollers
+-  B.Eng. Electrical Engineering, Universitas Syiah Kuala (GPA 3.42), focused on control systems, IoT and AI
+-  Turned campus CCTV into a parking sensor with YOLOv8 (precision 0.991, mAP50 0.991), presented at **IEEE ICAIDES 2025**
+-  1st place, technology innovation, Engineering Expo 2023 · 2nd place, Habibie Tech Festival 2024
+-  Programmed PLC logic for an ATS/AMF panel at an LNG facility and built RFID attendance terminals used in schools
+-  Currently exploring local LLMs, RAG and edge AI on microcontrollers
 
 ### Featured projects
 
